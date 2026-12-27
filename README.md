@@ -1,2 +1,1 @@
-# RoZen
-RoZen AI is a slimmed-down, non-general-purpose MoE small model. At the moment, because of limited computing power, it can only provide a local deployment small model with 360M parameters.
+RoZen AI is a lightweight, non-general MoE small model. Currently, due to computing power limitations, it can only provide a local deployment small model with 360M parameters. Right now, it's only meant for learning and handling some small problems, and it doesn't have the ability to tackle big problems yet.
