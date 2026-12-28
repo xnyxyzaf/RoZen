@@ -1,25 +1,24 @@
 RoZen Local Model License (v1.0)
 Copyright (c) 2026 xnyxyzaf / RoZen
 
-1. 许可范围
-本许可仅适用于本仓库当前公开分发的 RoZen 本地模型成品文件（包括模型权重、推理包及相关配置文件）。
-本仓库不包含训练器源码、核心架构源码；本许可不授予任何源代码权利。
+1. Scope of License
+This license only applies to the RoZen local model finished files currently publicly distributed in this repository (including model weights, inference packages, and related configuration files). This repository does not include the trainer source code or core architecture source code; this license does not grant any rights to the source code.
 
-2. 允许的行为
-在保留本许可和署名声明的前提下，允许个人免费下载并在本地运行本模型，用于个人学习、研究、测试和非商业用途。
+2. Permitted Actions
+Under the condition of retaining this license and attribution statement, individuals are allowed to freely download and run this model locally for personal learning, research, testing, and non-commercial purposes.
 
-3. 限制
-未经作者明确书面许可，不得：
-(a) 将本模型成品或其修改版用于商业销售、付费服务、商业产品集成；
-(b) 转售、倒卖、打包收费分发本模型文件；
-(c) 冒充 RoZen 官方或作者本人，发布误导性声明；
-(d) 去除署名与许可声明后重新分发，或宣称模型为他人原创。
+3. Restrictions
+Without the author's explicit written permission, you may not:
+(a) Use this model or any modified version for commercial sales, paid services, or commercial product integration;
+(b) Resell, flip, or charge for redistributing these model files;
+(c) Impersonate RoZen or the author, or release misleading statements;
+(d) Remove the attribution and license statements and redistribute, or claim the model as someone else's original work.
 
-4. 闭源与非授权内容
-未在本仓库中公开的训练代码、内部组件、私钥、配置及其他未分发文件，均不在本许可范围内。
+4. Closed-Source and Unauthorized Content
+Training code, internal components, private keys, configurations, and other undistributed files not publicly available in this repository are not covered by this license.
 
-5. 免责声明
-本模型按“现状”提供，不附带任何明示或暗示担保。使用者自行承担运行与使用风险。
+5. Disclaimer
+This model is provided "as is" without any express or implied warranties. Users bear all risks associated with running and using it.
 
-6. 终止
-如违反本许可，授权自动终止，应立即停止使用并删除相关文件。
+6. Termination
+If you violate this license, the authorization automatically terminates, and you must immediately stop using and delete the related files.
