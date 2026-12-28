@@ -1,1 +1,2 @@
+This repo only releases the finished RoZen local models for personal, non-commercial learning and experience; the trainer and core source code are not public. Please don’t use it commercially, resell it, or pretend it’s official.
 RoZen AI is a lightweight, non-general MoE small model. Currently, due to computing power limitations, it can only provide a local deployment small model with 360M parameters. Right now, it's only meant for learning and handling some small problems, and it doesn't have the ability to tackle big problems yet.
